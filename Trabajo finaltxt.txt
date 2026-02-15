@@ -1,0 +1,16 @@
+Sergio Segura
+Carné 26004204
+
+Descripción del problema
+
+El problema que tiene la empresa es que hoy relizan cotizaciones de forma manual, lo que eso les limita poder atender todas las demandans que el mercado les requiere
+
+
+Algoritmo del procedimiento
+
+1. Ingrese el nombre del requiriente
+2. Ingrese la edad del requiriente
+3. De tener esposa o esposo ingrese la edad de la pareja
+4. Ingrese el número de hijo si tiene hijo
+5. Ingrese el  número de propiedades si las tiene
+6. Ingrese su salario mensual
