@@ -1,0 +1,3 @@
+El programa funciona como un cotizador, en el cual se nos pide ingresar variables como el nombre, edad, edad de la esposa/o si tuviera, el número de hijos si los tuviere, el número de propiedades que posee, así como el salario mensual.  Cada variable afecta
+cotización ya que hay porcentajes establecidos que van sumando a la cotización.  Debemos considerar que si el día de mañana esos porcetajes varían debe hacerse el ajuste necesario, así como los rangos de edades que hoy están establecidos. Al final el usuario
+podrá contar con una cotización de acuerdo a sus respuestas.  El programa se termina de ejecutar en el momento que ingresan Salir. 
